@@ -1,0 +1,14 @@
+# Core — semantic embeddings + reranker, required for the eval and CLI
+numpy>=1.24
+sentence-transformers>=2.6
+
+# Optional — LLM query understanding + theme synthesis (OpenAI)
+# pip install openai
+# openai>=1.0
+
+# Optional — clickable UI
+# pip install streamlit
+# streamlit>=1.36
+
+# Optional — scaled vector store (drop-in for the in-memory index)
+# chromadb>=0.5
