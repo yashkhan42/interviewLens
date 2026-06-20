@@ -1,0 +1,19 @@
+{
+  "interview_id": "int_002",
+  "title": "Cadence - User Interview: Devin (Eng Lead, mid-size SaaS)",
+  "participant": "Devin",
+  "turns": [
+    {"turn_index": 0, "speaker": "Researcher", "role": "moderator", "t_start": "00:00:09", "text": "Devin, thanks for the time. What's your role and how does Cadence fit in?"},
+    {"turn_index": 1, "speaker": "Devin", "role": "participant", "t_start": "00:00:20", "text": "I'm an engineering lead at a mid-size SaaS company. We use Cadence so I can keep tabs on three squads without sitting in three separate standups. I just read the updates over coffee in the morning."},
+    {"turn_index": 2, "speaker": "Researcher", "role": "moderator", "t_start": "00:01:11", "text": "How did onboarding go for your team?"},
+    {"turn_index": 3, "speaker": "Devin", "role": "participant", "t_start": "00:01:22", "text": "That was the painful part. Inviting people was fine, but getting them to actually understand what a good update looks like took weeks. The setup wizard doesn't really explain the why, so I ended up writing my own internal doc on how to use it. Onboarding new engineers is still the thing I dread."},
+    {"turn_index": 4, "speaker": "Researcher", "role": "moderator", "t_start": "00:02:40", "text": "What would have made that easier?"},
+    {"turn_index": 5, "speaker": "Devin", "role": "participant", "t_start": "00:02:49", "text": "Honestly, some guided examples during setup. Show me a filled-in standup, not an empty box. Let me clone a starting template instead of staring at a blank screen."},
+    {"turn_index": 6, "speaker": "Researcher", "role": "moderator", "t_start": "00:03:30", "text": "Any feature gaps you keep running into?"},
+    {"turn_index": 7, "speaker": "Devin", "role": "participant", "t_start": "00:03:41", "text": "Calendar integration is the big one for me. I want Cadence to know our sprint schedule and nudge people before sprint review, pulling from Google Calendar. Right now it lives in its own world, totally separate from everything else we use."},
+    {"turn_index": 8, "speaker": "Researcher", "role": "moderator", "t_start": "00:04:55", "text": "How's the notification experience?"},
+    {"turn_index": 9, "speaker": "Devin", "role": "participant", "t_start": "00:05:06", "text": "Too noisy, frankly. I get pinged every time anyone posts anything. I've basically started ignoring the notifications, which is bad because then I miss the ones that actually matter. There's no way to tune it down to just my squads."},
+    {"turn_index": 10, "speaker": "Researcher", "role": "moderator", "t_start": "00:06:20", "text": "Any concerns about adopting it more broadly?"},
+    {"turn_index": 11, "speaker": "Devin", "role": "participant", "t_start": "00:06:31", "text": "One thing my security team asked was where does this data live and who can see it. We put some sensitive roadmap stuff in these updates and I couldn't give them a clear answer on data residency or access controls. That's honestly a blocker for us going company-wide."}
+  ]
+}

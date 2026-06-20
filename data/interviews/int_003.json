@@ -1,0 +1,19 @@
+{
+  "interview_id": "int_003",
+  "title": "Cadence - User Interview: Priya (Founder, design studio)",
+  "participant": "Priya",
+  "turns": [
+    {"turn_index": 0, "speaker": "Researcher", "role": "moderator", "t_start": "00:00:10", "text": "Priya, can you set the scene - what kind of team are you on?"},
+    {"turn_index": 1, "speaker": "Priya", "role": "participant", "t_start": "00:00:19", "text": "I run a tiny design studio, just five of us. We picked up Cadence to stop doing status meetings, which were eating our mornings."},
+    {"turn_index": 2, "speaker": "Researcher", "role": "moderator", "t_start": "00:00:58", "text": "How's it working for a team your size?"},
+    {"turn_index": 3, "speaker": "Priya", "role": "participant", "t_start": "00:01:09", "text": "The product itself is lovely. The templates especially. We made one for client project updates and it's become the backbone of how we report internally. I genuinely love that part, it just fits how we work."},
+    {"turn_index": 4, "speaker": "Researcher", "role": "moderator", "t_start": "00:02:15", "text": "Anything holding you back?"},
+    {"turn_index": 5, "speaker": "Priya", "role": "participant", "t_start": "00:02:24", "text": "The price, honestly. For a five-person studio the per-seat cost feels steep for what is, at the end of the day, a structured text box. I keep eyeing cheaper alternatives even though I like this one more. If they had a small-team tier I'd feel a lot better about staying."},
+    {"turn_index": 6, "speaker": "Researcher", "role": "moderator", "t_start": "00:03:40", "text": "Is there functionality you find yourself wishing for?"},
+    {"turn_index": 7, "speaker": "Priya", "role": "participant", "t_start": "00:03:50", "text": "A Slack integration would be huge. We do everything in Slack, and asking the team to open another tab just to post their update is the single biggest reason our adoption dipped. Meet us where we already are."},
+    {"turn_index": 8, "speaker": "Researcher", "role": "moderator", "t_start": "00:05:02", "text": "How easy is it to find past updates when you need them?"},
+    {"turn_index": 9, "speaker": "Priya", "role": "participant", "t_start": "00:05:13", "text": "That's actually a weak spot. When I want to find what someone said about a project three weeks ago, search is clunky and I usually give up and just scroll. Finding old context is harder than it should be."},
+    {"turn_index": 10, "speaker": "Researcher", "role": "moderator", "t_start": "00:06:20", "text": "Did you have any trouble getting started initially?"},
+    {"turn_index": 11, "speaker": "Priya", "role": "participant", "t_start": "00:06:30", "text": "Setup was okay for me, but I'm technical. I could see a less technical teammate getting lost in that empty dashboard at the very start."}
+  ]
+}

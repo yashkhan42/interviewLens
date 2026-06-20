@@ -1,0 +1,19 @@
+{
+  "interview_id": "int_001",
+  "title": "Cadence - User Interview: Maya (PM, fintech startup)",
+  "participant": "Maya",
+  "turns": [
+    {"turn_index": 0, "speaker": "Researcher", "role": "moderator", "t_start": "00:00:12", "text": "Thanks for hopping on, Maya. To start, can you tell me what your team uses Cadence for?"},
+    {"turn_index": 1, "speaker": "Maya", "role": "participant", "t_start": "00:00:25", "text": "Yeah, so I'm a PM at a fintech startup, about thirty people. We use Cadence for our async daily standups because half the team is remote across time zones. It's basically replaced our morning standup call."},
+    {"turn_index": 2, "speaker": "Researcher", "role": "moderator", "t_start": "00:01:03", "text": "How was getting started with it? Walk me through your first week."},
+    {"turn_index": 3, "speaker": "Maya", "role": "participant", "t_start": "00:01:14", "text": "Honestly the onboarding was rough at first. I got dropped into this empty dashboard and had no idea whether I was supposed to create a team first or invite people first. I almost gave up on day one. Once I figured out the flow it was fine, but those first twenty minutes were genuinely confusing."},
+    {"turn_index": 4, "speaker": "Researcher", "role": "moderator", "t_start": "00:02:30", "text": "What's kept you using it since then?"},
+    {"turn_index": 5, "speaker": "Maya", "role": "participant", "t_start": "00:02:41", "text": "The templates, hands down. Being able to set a standard update format - what I shipped, what's blocked, what's next - and have everyone fill the same thing is so good. That consistency is the whole reason it works for us."},
+    {"turn_index": 6, "speaker": "Researcher", "role": "moderator", "t_start": "00:03:55", "text": "Is there anything that frustrates you day to day?"},
+    {"turn_index": 7, "speaker": "Maya", "role": "participant", "t_start": "00:04:07", "text": "The mobile app, for sure. It's basically unusable. It's slow, half my updates don't save, and it's crashed on me when I try to add a screenshot. I end up waiting until I'm at my laptop, which kind of defeats the point of async."},
+    {"turn_index": 8, "speaker": "Researcher", "role": "moderator", "t_start": "00:05:20", "text": "Anything you wish it connected to?"},
+    {"turn_index": 9, "speaker": "Maya", "role": "participant", "t_start": "00:05:31", "text": "Slack, one hundred percent. We live in Slack. If Cadence could post the daily summary into our team channel automatically, that would close the loop. Right now people just forget to go check the dashboard."},
+    {"turn_index": 10, "speaker": "Researcher", "role": "moderator", "t_start": "00:06:40", "text": "Last thing - any thoughts on pricing?"},
+    {"turn_index": 11, "speaker": "Maya", "role": "participant", "t_start": "00:06:50", "text": "It's priced per seat, and for a thirty-person team it adds up faster than I'd like. I get it, but when I think about adding the whole company it gives me pause. The per-seat model is my main hesitation about rolling it out wider."}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "interview_id": "int_004",
+  "title": "Cadence - User Interview: Tom (Director of Ops, logistics)",
+  "participant": "Tom",
+  "turns": [
+    {"turn_index": 0, "speaker": "Researcher", "role": "moderator", "t_start": "00:00:08", "text": "Tom, thanks for joining. What's the context for your Cadence usage?"},
+    {"turn_index": 1, "speaker": "Tom", "role": "participant", "t_start": "00:00:18", "text": "I'm a director of ops at a logistics company. Distributed team, lots of field staff in warehouses. Async updates are perfect for us in theory."},
+    {"turn_index": 2, "speaker": "Researcher", "role": "moderator", "t_start": "00:00:50", "text": "In theory?"},
+    {"turn_index": 3, "speaker": "Tom", "role": "participant", "t_start": "00:00:58", "text": "Well, the async concept is genuinely the thing I love. People contribute on their own schedule and I'm not herding everyone onto a call across three shifts. That part has been great for morale, no complaints there."},
+    {"turn_index": 4, "speaker": "Researcher", "role": "moderator", "t_start": "00:02:00", "text": "So what's the but?"},
+    {"turn_index": 5, "speaker": "Tom", "role": "participant", "t_start": "00:02:09", "text": "The mobile app. A lot of my team is on their phones in warehouses, not at desks. And the mobile experience is broken. It logs people out constantly, the formatting is a mess, and submissions fail silently so people think they posted when they didn't. For a field team that's almost a dealbreaker."},
+    {"turn_index": 6, "speaker": "Researcher", "role": "moderator", "t_start": "00:03:30", "text": "How was onboarding for a non-desk team?"},
+    {"turn_index": 7, "speaker": "Tom", "role": "participant", "t_start": "00:03:40", "text": "Confusing. The initial setup assumes you're a knowledge worker sitting at a computer. Getting warehouse leads through that first-run experience took a lot of hand-holding from me personally. The empty starting state didn't guide them at all."},
+    {"turn_index": 8, "speaker": "Researcher", "role": "moderator", "t_start": "00:05:00", "text": "Any integrations on your wishlist?"},
+    {"turn_index": 9, "speaker": "Tom", "role": "participant", "t_start": "00:05:10", "text": "We track issues in Jira. If Cadence could link a blocker in an update straight to a Jira ticket, that would save us a ton of copy-paste. Integrating with the tools we already run is what would take it from nice-to-have to essential for us."},
+    {"turn_index": 10, "speaker": "Researcher", "role": "moderator", "t_start": "00:06:25", "text": "Any reservations about expanding usage?"},
+    {"turn_index": 11, "speaker": "Tom", "role": "participant", "t_start": "00:06:35", "text": "Mostly data retention. How long is all this stored, can we export it, what happens if we leave? I don't want years of operational history locked in a tool I can't get out of. Nobody on their side could tell me the retention policy."}
+  ]
+}

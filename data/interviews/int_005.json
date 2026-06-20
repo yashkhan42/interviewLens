@@ -1,0 +1,19 @@
+{
+  "interview_id": "int_005",
+  "title": "Cadence - User Interview: Lena (Ops Manager, switched from competitor)",
+  "participant": "Lena",
+  "turns": [
+    {"turn_index": 0, "speaker": "Researcher", "role": "moderator", "t_start": "00:00:11", "text": "Lena, to start, what did you use before Cadence?"},
+    {"turn_index": 1, "speaker": "Lena", "role": "participant", "t_start": "00:00:20", "text": "We came from a competitor, one of the bigger standup bots. We switched about four months ago looking for something cleaner and less cluttered."},
+    {"turn_index": 2, "speaker": "Researcher", "role": "moderator", "t_start": "00:01:00", "text": "Has it delivered on cleaner?"},
+    {"turn_index": 3, "speaker": "Lena", "role": "participant", "t_start": "00:01:10", "text": "Mostly yes. The templates are a real highlight, far more flexible than what we had before, and the team actually fills them out now instead of skipping them. That's the one feature I'd be genuinely sad to lose."},
+    {"turn_index": 4, "speaker": "Researcher", "role": "moderator", "t_start": "00:02:20", "text": "What's been disappointing?"},
+    {"turn_index": 5, "speaker": "Lena", "role": "participant", "t_start": "00:02:30", "text": "Two things. The mobile app is weak, it feels like an afterthought, slow and clunky, and I do a lot on my phone so that really stings. And the notifications are overwhelming. Out of the box it pings constantly and I had to dig through settings to turn things off. Most people won't bother and they'll just tune all of it out."},
+    {"turn_index": 6, "speaker": "Researcher", "role": "moderator", "t_start": "00:03:55", "text": "How do you feel about what you're paying?"},
+    {"turn_index": 7, "speaker": "Lena", "role": "participant", "t_start": "00:04:05", "text": "It's on the expensive side. We justified it because the experience is nicer, but every renewal I have to defend the per-seat cost to finance. If a cheaper competitor closed the quality gap I'd have a hard time saying no to switching."},
+    {"turn_index": 8, "speaker": "Researcher", "role": "moderator", "t_start": "00:05:30", "text": "Anything you'd want them to build next?"},
+    {"turn_index": 9, "speaker": "Lena", "role": "participant", "t_start": "00:05:40", "text": "Fix mobile first, honestly. Then maybe smarter digests, one good summary instead of twenty separate pings. The raw material is all here, it just needs tuning."},
+    {"turn_index": 10, "speaker": "Researcher", "role": "moderator", "t_start": "00:06:45", "text": "Would you recommend it to a peer?"},
+    {"turn_index": 11, "speaker": "Lena", "role": "participant", "t_start": "00:06:54", "text": "Yes, with an asterisk. Great on desktop, lovely templates, but go in knowing the mobile app is rough and that you'll need to spend time taming the notifications."}
+  ]
+}
