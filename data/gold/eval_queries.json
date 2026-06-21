@@ -1,0 +1,30 @@
+[
+  {
+    "query": "Where did participants express frustration with onboarding or getting started?",
+    "relevant": [["int_001", 3], ["int_002", 3], ["int_004", 7]]
+  },
+  {
+    "query": "What concerns came up about pricing or cost?",
+    "relevant": [["int_001", 11], ["int_003", 5], ["int_005", 7]]
+  },
+  {
+    "query": "What integrations are users asking for?",
+    "relevant": [["int_001", 9], ["int_002", 7], ["int_003", 7], ["int_004", 9]]
+  },
+  {
+    "query": "What do users love most about the product?",
+    "relevant": [["int_001", 5], ["int_003", 3], ["int_005", 3], ["int_004", 3]]
+  },
+  {
+    "query": "What problems do people have with the mobile app?",
+    "relevant": [["int_001", 7], ["int_004", 5], ["int_005", 5]]
+  },
+  {
+    "query": "Did anyone raise data privacy, security, or data retention concerns?",
+    "relevant": [["int_002", 11], ["int_004", 11]]
+  },
+  {
+    "query": "What feedback was there about notifications being too noisy?",
+    "relevant": [["int_002", 9], ["int_005", 5]]
+  }
+]
