@@ -41,7 +41,7 @@ with st.sidebar:
     k = st.slider("Results", 1, 10, 5)
     has_key = bool(os.environ.get("OPENAI_API_KEY"))
     st.divider()
-    st.write("LLM synthesis:", "enabled ✅" if has_key else "set OPENAI_API_KEY")
+    st.write("LLM synthesis:", "enabled" if has_key else "set OPENAI_API_KEY")
 
 interviews, index, embedder = build()
 st.caption(f"{len(interviews)} interviews indexed.")
