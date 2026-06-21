@@ -1,12 +1,10 @@
 # InterviewLens
 
-Semantic search over customer interview transcripts. I built this as a work sample
-for the Great Question AI engineering internship, based on the first project on your
-list (search across lots of interview hours).
+Semantic search over customer interview transcripts.
 
-I didn't just want to do "embeddings + cosine similarity" since that felt too generic.
-I tried to focus on a few things that I think make search over *research interviews*
-specifically harder, and added a small eval to check whether my choices actually help.
+A plain "embeddings + cosine similarity" approach felt too generic, so this focuses on a
+few things that make search over *research interviews* specifically harder, with a small
+eval to check whether those choices actually help.
 
 ```bash
 pip install numpy sentence-transformers   # core (downloads a small model on first run)
